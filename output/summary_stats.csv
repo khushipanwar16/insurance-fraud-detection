@@ -1,0 +1,7 @@
+Metric,Value
+Total Claims,1000.0
+Fraud Claims,247.0
+Non-Fraud Claims,753.0
+Fraud Rate (%),24.7
+Avg Claim Amount (Fraud $),60302.11
+Avg Claim Amount (Non-Fraud $),50288.61
